@@ -40,7 +40,7 @@ Trading involves risk, and users should always learn and practice before making 
 
 Visit the blog for more educational content:
 
-👉 https://yourwebsite.com
+👉 https://fxsignalsfree.com/
 
 ---
 
